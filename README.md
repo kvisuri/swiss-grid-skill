@@ -31,3 +31,7 @@ node --test skills/swiss-grid/scripts/engine.test.mjs
 ## Source
 
 swiss-grid comes from ruutu, a project by Kerkko Visuri. Ruutu is Finnish for a square, a window pane, a box to tick. The method is paraphrased from Josef Müller-Brockmann, *Grid systems in graphic design / Raster systeme für die visuelle Gestaltung* (Niggli, 1981). This project is not affiliated with the author's estate or the publisher.
+
+## Licence
+
+[MIT](LICENSE)
