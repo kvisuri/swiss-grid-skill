@@ -59,6 +59,12 @@ Every element takes whole fields, with a `col`, `row`, `w` and `h`. Plan the pla
 - **Charts**: one column per category, zero on a field foot or the page edge. Bar heights follow the data and are exempt from the rows.
 - **Interfaces**: controls are a whole number of lines tall (2 lines = 48 px at 16/24; class `controls`). Rows in tables and lists are 1, 2 or 3 lines. Navigation takes a column or a row of fields, not an arbitrary width.
 
+#### By kind of page
+- **Hero section**: three or four things in all. One picture takes whole fields or bleeds off two or three edges, one headline is large enough to be the second picture, and one column of text hangs from a line that something else also starts on. Facts share the top line of one row. Nothing sits in a card on top of the photograph; give text its own fields, or a calm part of the picture.
+- **Content-heavy site, journal, report**: use at most three picture sizes, all multiples of one field, and at most three headline sizes, one per rank. Keep every reading column the same width. Let the lead be clearly larger than all the rest. Separate sections with an empty row, not with boxes, tints and rules together. Run at least one line straight across the page that several blocks start on.
+- **Poster, cover**: one idea at a scale that fills half the fields or more. The geometry of the picture and of the grid should be the same geometry. All small text in one or two rows.
+- **Forms, calendars, dashboards, booking flows**: the raster has the least to add here, and forcing it makes them worse. Use the column edges and the line height, keep the controls' usual shape, size and grouping, and leave the composition alone. Say so if someone asks for more.
+
 The grid must not flatten the design. Keep the project's own colour, typeface and imagery. Swiss construction does not oblige red and Helvetica.
 
 ### 5. Check
