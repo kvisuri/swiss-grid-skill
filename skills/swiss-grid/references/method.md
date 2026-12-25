@@ -27,7 +27,7 @@ Sizes share the raster if their leading meets it after a whole number of lines. 
 Equal leading is not enough on its own. A 40/48 line hung from a cap line has its baseline between two text baselines, because its capitals are taller. So hang one block from the cap line, and stand a mixed row on a baseline with the class `stand`, which moves each item by the difference in cap height. Figures in some faces are shorter than capitals; align a large numeral to the field foot instead.
 
 ## Columns (pp. 30, 57)
-About 7 to 10 words a line for running text. The narrower the column, the smaller the type. The script assumes 6 characters a word at half an em each; condensed or wide faces shift this.
+About 7 to 10 words a line for running text. A narrow column needs smaller type to reach that count. The script assumes 6 characters a word at half an em each; condensed or wide faces shift this.
 
 The horizontal gutter defaults to the empty line. Widen it for large type.
 
