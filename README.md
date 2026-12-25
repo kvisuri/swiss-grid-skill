@@ -5,7 +5,7 @@ A Claude skill for constructing modular grids the way Josef Müller-Brockmann di
 ## Install
 
 ```bash
-npx skills add kvisuri/ruutu-skill
+npx skills add kvisuri/swiss-grid-skill
 ```
 
 Or copy `skills/swiss-grid` into `~/.claude/skills/`.
