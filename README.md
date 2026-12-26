@@ -30,7 +30,7 @@ node --test skills/swiss-grid/scripts/engine.test.mjs
 
 ## Source
 
-swiss-grid is made by Kerkko Visuri: [examples](https://raster.kerkko.me). The method is paraphrased from Josef Müller-Brockmann, *Grid systems in graphic design / Raster systeme für die visuelle Gestaltung* (Niggli, 1981). This project is not affiliated with the author's estate or the publisher.
+swiss-grid is made by Kerkko Visuri: [examples](https://swissgrid.kerkko.me). The method is paraphrased from Josef Müller-Brockmann, *Grid systems in graphic design / Raster systeme für die visuelle Gestaltung* (Niggli, 1981). This project is not affiliated with the author's estate or the publisher.
 
 ## Licence
 
